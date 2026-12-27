@@ -1,8 +1,8 @@
 # Telemetría IoT en Fórmula 1
 
 ## Autores
-- **[Nombre Apellido 1]** – [@usuario_github](https://github.com/usuario_github)
-- **[Nombre Apellido 2]** – [@usuario_github](https://github.com/usuario_github)
+- **Carlos Perez**  
+- **Jonathan Aguilar**  
 
 ---
 
