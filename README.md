@@ -1,4 +1,3 @@
-Autores: Jonathan Aguilar y Carlos Perez
 # Telemetria IoT en Formula 1
 
 ## Autores
